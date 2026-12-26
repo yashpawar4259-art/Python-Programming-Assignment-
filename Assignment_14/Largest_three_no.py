@@ -1,4 +1,12 @@
-largestno=lambda no1,no2,no3:max(no1,no2,no3)
+def largestno(no1,no2,no3):
+    if ((no1>no2) and (no1>no3)):
+        print("First Number Are Larger",no1)
+    elif (no2>no1) and (no2>no3):
+         print("Second Number Are Larger",no2)
+    else:
+         print("third Number Are Larger",no3)
+    
+    
 def main():
     No1=int(input("Enter First Number:"))
     No2=int(input("Enter Second Number:"))
@@ -6,14 +14,7 @@ def main():
 
     largest=largestno(No1,No2,No3)
 
-    if (largest==No1):
-        print("First Number Are Larger")
-    elif (largest==No2):
-        print("Second Number Are Larger")
-    else:
-        print("third Number Are Larger")
-
-
+  
 
 if __name__=="__main__":
     main()
